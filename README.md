@@ -45,18 +45,6 @@ The mission is simple:
 | 📱 Responsive Design | Designed for desktop and mobile screens. |
 | ⚔️ Samurai UI | Cinematic Japanese-inspired visual experience. |
 
-## 🎨 Project Preview
-
-<div align="center">
-
-<!-- Replace this with your actual GitHub screenshot URL -->
-
-<img src="public/images/samurai-bg.png" width="90%" alt="Samurai Translator artwork"/>
-
-*Samurai-inspired visual theme*
-
-</div>
-
 ## 🛠️ Technology Stack
 
 <div align="center">
