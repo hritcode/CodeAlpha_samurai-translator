@@ -16,8 +16,7 @@
 
 <br/>
 
-[🌐 Live Website](https://codealpha-samurai-translator.vercel.app/) • [📖 Documentation](#installation) • [🐛 Report Bug](https://github.com/hritcode/CodeAlpha_samurai-translator/issues)
-
+[🌐 Live Website](https://codealpha-samurai-translator.vercel.app/) 
 </div>
 
 ---
